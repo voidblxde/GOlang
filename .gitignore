@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build
+bin/
+frontend/dist/
+*.exe
+
+# Env and keys
+.env
+.env.local
+pgp_public.asc
+pgp_private.asc
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
